@@ -3,9 +3,8 @@
 <summary></summary>
 guess
 digraph G {
-    layout=dot splines=true compound=true overlap=false fontname="Noto Sans CJK SC"
-    node [shape=Mrecord fontname="Source Code Pro"]
-    edge [fontname="Noto Sans CJK SC"]
+    layout=dot splines=true compound=true overlap=false
+    node [shape=Mrecord]
 
     subgraph cluster_fw {
         style=invis
