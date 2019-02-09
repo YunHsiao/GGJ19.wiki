@@ -1,4 +1,4 @@
-![](https://g.gravizo.com/source/g?https%3A//github.com/YunHsiao/GGJ19/wiki/gravizo-test)
+![](https://g.gravizo.com/source/custom_mark?https%3A//github.com/YunHsiao/GGJ19/wiki/gravizo-test)
 
 <!-- 
 custom_mark
