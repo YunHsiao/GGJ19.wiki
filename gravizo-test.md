@@ -1,5 +1,6 @@
 ![](https://g.gravizo.com/source/guess?https%3A//github.com/YunHsiao/GGJ19/wiki/gravizo-test)
-<!-- 
+<details> 
+<summary></summary>
 guess
 digraph G {
     layout=dot splines=true compound=true overlap=false fontname="Noto Sans CJK SC"
@@ -33,4 +34,4 @@ digraph G {
     rnd:mats -> mat [dir=back arrowtail=ediamond]
 }
 guess
--->
+</details> 
