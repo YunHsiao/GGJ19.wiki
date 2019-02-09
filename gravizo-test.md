@@ -6,20 +6,10 @@ digraph G {
     layout=dot splines=true compound=true overlap=false
     node [shape=Mrecord]
 
-    subgraph cluster_fw {
-        style=invis
-        ast [label="Asset"]
-        cmp [label="Component"]
-    }
-
     mat [label="Material | { defines | properties | <efx> effect}"]
     efx [label="EffectAsset | { techniques | property list | <shd> shader list }"]
     lib [label="ProgramLib | { shader instances | <temp> shader templates }"]
 
-    subgraph cluster_s {
-        style=dotted label="auto-generated off-line from effect asset" labelloc=b
-        shd [label="ShaderInfo | { name | vert | frag | defines | uniforms | attributes | extensions }"]
-    }
 
     ast -> mat [dir=back arrowtail=empty]
     ast -> efx [dir=back arrowtail=empty]
