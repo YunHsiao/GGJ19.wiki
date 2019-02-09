@@ -1,7 +1,6 @@
-![](https://g.gravizo.com/source/custom_mark?https%3A//github.com/YunHsiao/GGJ19/wiki/gravizo-test)
-
+![](https://g.gravizo.com/source/guess?https%3A//github.com/YunHsiao/GGJ19/wiki/gravizo-test)
 <!-- 
-custom_mark
+guess
 digraph G {
     layout=dot splines=true compound=true overlap=false fontname="Noto Sans CJK SC"
     node [shape=Mrecord fontname="Source Code Pro"]
@@ -33,5 +32,5 @@ digraph G {
     cmp -> rnd [dir=back arrowtail=empty]
     rnd:mats -> mat [dir=back arrowtail=ediamond]
 }
-custom_mark
+guess
 -->
